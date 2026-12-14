@@ -106,7 +106,7 @@ microservice-chart:
     CACHE_NOTICE_DETAILS_EVICT_SECONDS: "20"
     OTEL_SERVICE_NAME: "pagopa-bizevents-service"
     OTEL_RESOURCE_ATTRIBUTES: "deployment.environment=dev"
-    OTEL_EXPORTER_OTLP_ENDPOINT: "http://otel-collector.elastic-system.svc:4317"
+    OTEL_EXPORTER_OTLP_ENDPOINT: "http://otel-scalable-lb-collector.otel.svc.cluster.local:4317"
     OTEL_LOGS_EXPORTER: none
     OTEL_TRACES_SAMPLER: "always_on"
   envFieldRef:
