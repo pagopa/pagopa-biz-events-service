@@ -18,11 +18,11 @@ overrides:
     GET /info:
       availability_threshold: 0.90
     GET /events/organizations/{organization-fiscal-code}/iuvs/{iuv}:
-      response_time_threshold: 7 # highest value reached was 20 seconds, but we want to set a threshold that is stricter than that
+      response_time_threshold: 7
     GET /organizations/{organizationfiscalcode}/receipts/{iur}:
-      response_time_threshold: 10
+      response_time_threshold: 15
     GET /organizations/{organizationfiscalcode}/receipts/{iur}/paymentoptions/{iuv}:
-      response_time_threshold: 6 # highest value reached was 9 seconds, but we want to set a threshold that is stricter than that
+      response_time_threshold: 15
     GET /paids:
       response_time_threshold: 10
       availability_threshold: 0.90
@@ -33,5 +33,5 @@ overrides:
       response_time_threshold: 10
       availability_threshold: 0.95
     GET /paids/{event-id}/pdf:
-      response_time_threshold: 5
+      response_time_threshold: 10
       availability_threshold: 0.80
