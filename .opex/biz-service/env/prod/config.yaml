@@ -18,7 +18,7 @@ overrides:
     GET /info:
       availability_threshold: 0.90
     GET /events/organizations/{organization-fiscal-code}/iuvs/{iuv}:
-      response_time_threshold: 15
+      response_time_threshold: 25
     GET /organizations/{organizationfiscalcode}/receipts/{iur}:
       response_time_threshold: 15
     GET /organizations/{organizationfiscalcode}/receipts/{iur}/paymentoptions/{iuv}:
