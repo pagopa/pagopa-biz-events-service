@@ -20,7 +20,10 @@ overrides:
     GET /events/organizations/{organization-fiscal-code}/iuvs/{iuv}:
       response_time_threshold: 25
     GET /organizations/{organizationfiscalcode}/receipts/{iur}:
-      response_time_threshold: 15
+      response_time_threshold: 20
+      response_time_evaluation_frequency: 10
+      response_time_evaluation_time_window: 20
+      response_time_event_occurrences: 5
     GET /organizations/{organizationfiscalcode}/receipts/{iur}/paymentoptions/{iuv}:
       response_time_threshold: 15
     GET /paids:
